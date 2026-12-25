@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'none'">
+<title>Headroom beta</title>
+<meta name="description" content="Try Headroom, an iPhone app that finds duplicate photos and large videos without uploading anything. Ask for a TestFlight invite.">
+<meta name="theme-color" content="#005e59">
+<meta property="og:title" content="Try the Headroom beta">
+<meta property="og:description" content="An iPhone app that finds duplicate photos and large videos without uploading anything.">
+<meta property="og:image" content="https://hdr.ml1.app/share.jpg">
+<meta property="og:url" content="https://hdr.ml1.app/">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="pitch">
+        <p class="brand"><img src="icon.png" alt="" width="44" height="44">Headroom</p>
+        <h1>Get your iPhone storage back</h1>
+        <p class="lead">Headroom finds duplicate photos, lookalike shots and large videos. You choose what goes. Everything is checked on your iPhone and nothing is uploaded.</p>
+
+        <form id="signup" novalidate>
+          <h2>Join the beta</h2>
+          <div class="names">
+            <div>
+              <label for="firstName">First name</label>
+              <input id="firstName" name="firstName" autocomplete="given-name" maxlength="60" required aria-describedby="firstName-error">
+              <p class="error" id="firstName-error"></p>
+            </div>
+            <div>
+              <label for="lastName">Last name</label>
+              <input id="lastName" name="lastName" autocomplete="family-name" maxlength="60" required aria-describedby="lastName-error">
+              <p class="error" id="lastName-error"></p>
+            </div>
+          </div>
+          <label for="email">Apple Account email</label>
+          <input id="email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="none" spellcheck="false" maxlength="254" required aria-describedby="email-hint email-error">
+          <p class="hint" id="email-hint">The one you use for the App Store. You’ll find it at the top of Settings, under your name.</p>
+          <p class="error" id="email-error"></p>
+          <div class="extra" aria-hidden="true">
+            <label for="website">Leave this empty</label>
+            <input id="website" name="website" tabindex="-1" autocomplete="off">
+          </div>
+          <button>Ask for an invite</button>
+          <p class="error" id="form-error" role="alert"></p>
+          <p class="hint">Free, for iPhones with iOS 17 or later. Your name and email are used only to invite you to the beta.</p>
+          <noscript><p class="error">This form needs JavaScript. Please turn it on and reload the page.</p></noscript>
+        </form>
+
+        <div class="done" id="done" tabindex="-1" hidden>
+          <h2 id="done-title"></h2>
+          <p id="done-text"></p>
+        </div>
+      </div>
+
+      <figure>
+        <div class="phone" role="img" aria-label="The Headroom home screen, showing free storage and what a scan found: duplicates, similar photos, screenshots, blurry photos, large videos and screen recordings.">
+          <div class="screen" aria-hidden="true">
+            <div class="status"><b>9:41</b><i></i></div>
+            <p class="title">Headroom</p>
+            <div class="card storage">
+              <p class="free">23.4 GB</p>
+              <p class="muted">available of 128 GB</p>
+              <div class="bar"><span></span></div>
+              <p class="muted">104.6 GB used</p>
+            </div>
+            <p class="head">Found in your library</p>
+            <ul class="card">
+              <li><svg viewBox="0 0 24 24"><path d="M8 8V5a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1h-3M5 8h10a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/></svg>Duplicates<span>212 · 1.1 GB</span></li>
+              <li><svg viewBox="0 0 24 24"><path d="M7 4h10M5 7h14M4 10h16v10H4zM5 18l4-4 3 3 3-4 4 5"/></svg>Similar photos<span>640 · 2.3 GB</span></li>
+              <li><svg viewBox="0 0 24 24"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg>Screenshots<span>385 · 420 MB</span></li>
+              <li><svg viewBox="0 0 24 24"><path d="M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16zM12 9v4M12 16v.1"/></svg>Possibly blurry<span>57 · 160 MB</span></li>
+              <li><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4zM8 5v14M16 5v14M4 12h16M4 8.5h4M4 15.5h4M16 8.5h4M16 15.5h4"/></svg>Large videos<span>31 · 9.8 GB</span></li>
+              <li><svg viewBox="0 0 24 24"><path d="M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg>Screen recordings<span>12 · 740 MB</span></li>
+            </ul>
+          </div>
+        </div>
+        <figcaption>Drawing of the app with sample numbers</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="next">
+    <div class="wrap">
+      <h2>What happens after you sign up</h2>
+      <ol>
+        <li><h3>Accept the team invite</h3><p>Apple emails you an invitation to App Store Connect. That is how testers are added to this beta. The invitation expires after 3 days.</p></li>
+        <li><h3>Get TestFlight</h3><p>A second email invites you to test Headroom. Open it on your iPhone and install Apple’s free TestFlight app.</p></li>
+        <li><h3>Install and try it</h3><p>Install Headroom from TestFlight. To report a problem, take a screenshot in the app and share it as beta feedback.</p></li>
+      </ol>
+      <p class="note">Invites are sent by hand, so the first email can take a little while.</p>
+    </div>
+  </section>
+
+  <section class="safe">
+    <div class="wrap">
+      <h2>Before you try it on your own photos</h2>
+      <div class="facts">
+        <p><b>You confirm every deletion.</b> Headroom shows you a review screen first, and then iOS asks you again.</p>
+        <p><b>Deleted items can be recovered.</b> They stay in Recently Deleted in Photos for up to 30 days. With iCloud Photos, deleting removes them from all your devices.</p>
+        <p><b>This is an early version.</b> Expect rough edges, and make sure you have a backup of photos you can’t lose.</p>
+      </div>
+    </div>
+  </section>
+</main>
+</body>
+</html>
