@@ -46,7 +46,7 @@ form.addEventListener('submit', async (event) => {
     });
     const result = await response.json().catch(() => ({}));
     if (response.ok && result.ok) {
-      return finish('You’re on the list', `Look out for an email from Apple at ${answers.email.trim()}. It will invite you to App Store Connect, and you need to accept within 3 days.`);
+      return finish('You’re on the list', `Look out for a TestFlight invitation at ${answers.email.trim()}, and open it on your iPhone.`);
     }
     if (result.error === 'full') {
       return finish('The beta is full', 'Every tester place is taken right now, so your details were not saved. Please check back later.');
